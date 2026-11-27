@@ -1,7 +1,7 @@
 {
-  "name": "kfcmacbff",
+  "name": "sansansalud-bff",
   "version": "0.0.1",
-  "description": "",
+  "description": "Backend for Frontend (BFF) en NestJS para el portal de autoatención de SansanSalud",
   "author": "",
   "private": true,
   "license": "UNLICENSED",
